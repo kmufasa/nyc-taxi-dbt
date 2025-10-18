@@ -1,0 +1,1 @@
+".dbt/ target/ dbt_packages/ logs/ *.pyc .env" 

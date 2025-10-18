@@ -1,0 +1,12 @@
+version: 2
+
+sources:
+  - name: raw
+    schema: raw
+    tables:
+      - name: raw_taxi_trips
+        description: "Raw NYC taxi trip data"
+        loaded_at_field: loaded_at
+      - name: raw_taxi_zones
+        description: "Raw taxi zone lookup data"
+        loaded_at_field: loaded_at

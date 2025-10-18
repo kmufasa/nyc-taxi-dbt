@@ -1,0 +1,1133 @@
+[0m20:36:22.807371 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257EB4EFA10>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257EB1ECB00>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257EADAAA80>]}
+
+
+============================== 20:36:22.820138 | a9d4a20a-e7a3-4407-88a8-91a91c8977bd ==============================
+[0m20:36:22.820138 [info ] [MainThread]: Running with dbt=1.10.13
+[0m20:36:22.822151 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\user\\.dbt'}
+[0m20:36:22.910586 [info ] [MainThread]: dbt version: 1.10.13
+[0m20:36:22.912602 [info ] [MainThread]: python version: 3.12.7
+[0m20:36:22.916648 [info ] [MainThread]: python path: C:\Anaconda3\python.exe
+[0m20:36:22.918680 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m20:36:26.118034 [info ] [MainThread]: Using profiles dir at C:\Users\user\.dbt
+[0m20:36:26.119802 [info ] [MainThread]: Using profiles.yml file at C:\Users\user\.dbt\profiles.yml
+[0m20:36:26.121815 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\user\snowfl\nyc_taxi_dbt\dbt_project.yml
+[0m20:36:26.126364 [info ] [MainThread]: adapter type: snowflake
+[0m20:36:26.128374 [info ] [MainThread]: adapter version: 1.10.2
+[0m20:36:26.486352 [info ] [MainThread]: Configuration:
+[0m20:36:26.486352 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m20:36:26.488359 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m20:36:26.490381 [info ] [MainThread]: Required dependencies:
+[0m20:36:26.492400 [debug] [MainThread]: Executing "git --help"
+[0m20:36:26.591628 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m20:36:26.594592 [debug] [MainThread]: STDERR: "b''"
+[0m20:36:26.595099 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m20:36:26.597112 [info ] [MainThread]: Connection:
+[0m20:36:26.599126 [info ] [MainThread]:   account: czbgsfa-qh66563
+[0m20:36:26.603181 [info ] [MainThread]:   user: araba101
+[0m20:36:26.605204 [info ] [MainThread]:   database: nyc_taxi
+[0m20:36:26.605204 [info ] [MainThread]:   warehouse: taxi_wh
+[0m20:36:26.607217 [info ] [MainThread]:   role: public
+[0m20:36:26.609230 [info ] [MainThread]:   schema: raw
+[0m20:36:26.610531 [info ] [MainThread]:   authenticator: None
+[0m20:36:26.611040 [info ] [MainThread]:   oauth_client_id: None
+[0m20:36:26.613053 [info ] [MainThread]:   query_tag: None
+[0m20:36:26.613053 [info ] [MainThread]:   client_session_keep_alive: False
+[0m20:36:26.615066 [info ] [MainThread]:   host: None
+[0m20:36:26.617091 [info ] [MainThread]:   port: None
+[0m20:36:26.619608 [info ] [MainThread]:   proxy_host: None
+[0m20:36:26.619608 [info ] [MainThread]:   proxy_port: None
+[0m20:36:26.621621 [info ] [MainThread]:   protocol: None
+[0m20:36:26.623634 [info ] [MainThread]:   connect_retries: 1
+[0m20:36:26.623634 [info ] [MainThread]:   connect_timeout: None
+[0m20:36:26.625147 [info ] [MainThread]:   retry_on_database_errors: False
+[0m20:36:26.627158 [info ] [MainThread]:   retry_all: False
+[0m20:36:26.627158 [info ] [MainThread]:   insecure_mode: False
+[0m20:36:26.629171 [info ] [MainThread]:   reuse_connections: True
+[0m20:36:26.631184 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m20:36:26.633197 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m20:36:27.595649 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m20:36:27.773881 [debug] [MainThread]: Using snowflake connection "debug"
+[0m20:36:27.775893 [debug] [MainThread]: On debug: select 1 as id
+[0m20:36:27.775893 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m20:36:32.444715 [debug] [MainThread]: SQL status: SUCCESS 1 in 4.669 seconds
+[0m20:36:32.446725 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m20:36:32.448736 [info ] [MainThread]: [32mAll checks passed![0m
+[0m20:36:32.456359 [debug] [MainThread]: Command `dbt debug` succeeded at 20:36:32.455345 after 10.06 seconds
+[0m20:36:32.456359 [debug] [MainThread]: Connection 'debug' was left open.
+[0m20:36:32.458386 [debug] [MainThread]: On debug: Close
+[0m20:36:32.595448 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257EDB06F60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257F0F0B500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000257F0F0B560>]}
+[0m20:36:32.595448 [debug] [MainThread]: Flushing usage events
+[0m20:36:33.199696 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:06:13.587046 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F0A7E3620>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F07D2C110>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F0A213290>]}
+
+
+============================== 21:06:13.600890 | a7036c72-9b51-420c-a9e5-d39bda35d7d2 ==============================
+[0m21:06:13.600890 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:06:13.604926 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt docs generate', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_cache_events': 'False', 'empty': 'None', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m21:06:16.903180 [warn ] [MainThread]: [[33mWARNING[0m][DuplicateYAMLKeysDeprecation]: Deprecated functionality
+Duplicate key 'profile' in "<unicode string>", line 39, column 1 in file
+`C:\Users\user\snowfl\nyc_taxi_dbt\dbt_project.yml`
+[0m21:06:16.907214 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': 'a7036c72-9b51-420c-a9e5-d39bda35d7d2', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F0DE9BF50>]}
+[0m21:06:17.902408 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'a7036c72-9b51-420c-a9e5-d39bda35d7d2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F0A1A8B00>]}
+[0m21:06:18.138226 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'a7036c72-9b51-420c-a9e5-d39bda35d7d2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F0BEF4AA0>]}
+[0m21:06:18.142252 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:06:19.251946 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m21:06:19.253954 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m21:06:19.255966 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'a7036c72-9b51-420c-a9e5-d39bda35d7d2', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F0AD8D190>]}
+[0m21:06:27.491670 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.nyc_taxi_dbt.int_trip_enriched' (models\intermediate\int_trip_enriched.sql) depends on a node named 'stg_taxi_zones' which was not found
+[0m21:06:27.495699 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- DuplicateYAMLKeysDeprecation: 9 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m21:06:27.499746 [debug] [MainThread]: Command `dbt docs generate` failed at 21:06:27.499746 after 14.47 seconds
+[0m21:06:27.501757 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F0BEB1340>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F0FA60050>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000016F0C6E43E0>]}
+[0m21:06:27.503509 [debug] [MainThread]: Flushing usage events
+[0m21:06:28.069351 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:06:55.969067 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A83354BF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A80F5C4A0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A837BC530>]}
+
+
+============================== 21:06:55.982922 | 2cfd1236-e995-4d3c-bccd-1bb65302b3dc ==============================
+[0m21:06:55.982922 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:06:55.984940 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt docs generate', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'printer_width': '80', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\user\\.dbt'}
+[0m21:06:59.225589 [warn ] [MainThread]: [[33mWARNING[0m][DuplicateYAMLKeysDeprecation]: Deprecated functionality
+Duplicate key 'profile' in "<unicode string>", line 39, column 1 in file
+`C:\Users\user\snowfl\nyc_taxi_dbt\dbt_project.yml`
+[0m21:06:59.227611 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'deprecation', 'label': '2cfd1236-e995-4d3c-bccd-1bb65302b3dc', 'property_': 'warn', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A850A4800>]}
+[0m21:06:59.887417 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '2cfd1236-e995-4d3c-bccd-1bb65302b3dc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A88538B00>]}
+[0m21:07:00.092590 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '2cfd1236-e995-4d3c-bccd-1bb65302b3dc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A86E8B0E0>]}
+[0m21:07:00.096618 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:07:00.973527 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m21:07:00.975281 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m21:07:00.977290 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '2cfd1236-e995-4d3c-bccd-1bb65302b3dc', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A886C6900>]}
+[0m21:07:05.515872 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.nyc_taxi_dbt.int_trip_enriched' (models\intermediate\int_trip_enriched.sql) depends on a node named 'stg_taxi_zones' which was not found
+[0m21:07:05.519637 [warn ] [MainThread]: [[33mWARNING[0m][DeprecationsSummary]: Deprecated functionality
+Summary of encountered deprecations:
+- DuplicateYAMLKeysDeprecation: 9 occurrences
+To see all deprecation instances instead of just the first occurrence of each,
+run command again with the `--show-all-deprecations` flag. You may also need to
+run with `--no-partial-parse` as some deprecations are only encountered during
+parsing.
+[0m21:07:05.523644 [debug] [MainThread]: Command `dbt docs generate` failed at 21:07:05.523644 after 9.91 seconds
+[0m21:07:05.525660 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A8324D490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018AFDA84F80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000018A88C2BB30>]}
+[0m21:07:05.527671 [debug] [MainThread]: Flushing usage events
+[0m21:07:06.134239 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:18:33.004415 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F54900B740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F54C4A1DF0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F54C4A26C0>]}
+
+
+============================== 21:18:33.018242 | 9631259c-198a-4eb7-9eeb-59afc10c0642 ==============================
+[0m21:18:33.018242 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:18:33.020252 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt debug', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'None', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\user\\.dbt'}
+[0m21:18:33.121065 [info ] [MainThread]: dbt version: 1.10.13
+[0m21:18:33.123075 [info ] [MainThread]: python version: 3.12.7
+[0m21:18:33.125092 [info ] [MainThread]: python path: C:\Anaconda3\python.exe
+[0m21:18:33.129151 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:18:36.440096 [info ] [MainThread]: Using profiles dir at C:\Users\user\.dbt
+[0m21:18:36.442107 [info ] [MainThread]: Using profiles.yml file at C:\Users\user\.dbt\profiles.yml
+[0m21:18:36.444118 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\user\snowfl\nyc_taxi_dbt\dbt_project.yml
+[0m21:18:36.450217 [info ] [MainThread]: adapter type: snowflake
+[0m21:18:36.453455 [info ] [MainThread]: adapter version: 1.10.2
+[0m21:18:36.823363 [info ] [MainThread]: Configuration:
+[0m21:18:36.823363 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:18:36.825382 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:18:36.827415 [info ] [MainThread]: Required dependencies:
+[0m21:18:36.829428 [debug] [MainThread]: Executing "git --help"
+[0m21:18:36.947436 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:18:36.947436 [debug] [MainThread]: STDERR: "b''"
+[0m21:18:36.949450 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:18:36.949450 [info ] [MainThread]: Connection:
+[0m21:18:36.952488 [info ] [MainThread]:   account: czbgsfa-qh66563
+[0m21:18:36.955031 [info ] [MainThread]:   user: araba101
+[0m21:18:36.955031 [info ] [MainThread]:   database: nyc_taxi
+[0m21:18:36.957042 [info ] [MainThread]:   warehouse: taxi_wh
+[0m21:18:36.959055 [info ] [MainThread]:   role: public
+[0m21:18:36.959055 [info ] [MainThread]:   schema: raw
+[0m21:18:36.961070 [info ] [MainThread]:   authenticator: None
+[0m21:18:36.962248 [info ] [MainThread]:   oauth_client_id: None
+[0m21:18:36.964256 [info ] [MainThread]:   query_tag: None
+[0m21:18:36.964256 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:18:36.966271 [info ] [MainThread]:   host: None
+[0m21:18:36.968281 [info ] [MainThread]:   port: None
+[0m21:18:36.968281 [info ] [MainThread]:   proxy_host: None
+[0m21:18:36.972345 [info ] [MainThread]:   proxy_port: None
+[0m21:18:36.972345 [info ] [MainThread]:   protocol: None
+[0m21:18:36.974360 [info ] [MainThread]:   connect_retries: 1
+[0m21:18:36.976371 [info ] [MainThread]:   connect_timeout: None
+[0m21:18:36.978384 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:18:36.978384 [info ] [MainThread]:   retry_all: False
+[0m21:18:36.979831 [info ] [MainThread]:   insecure_mode: False
+[0m21:18:36.981844 [info ] [MainThread]:   reuse_connections: True
+[0m21:18:36.981844 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:18:36.983857 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:18:37.969563 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:18:38.158917 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:18:38.158917 [debug] [MainThread]: On debug: select 1 as id
+[0m21:18:38.160932 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:18:42.640436 [debug] [MainThread]: SQL status: SUCCESS 1 in 4.480 seconds
+[0m21:18:42.644203 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:18:42.646227 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:18:42.652314 [debug] [MainThread]: Command `dbt debug` succeeded at 21:18:42.652314 after 9.99 seconds
+[0m21:18:42.654329 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:18:42.656381 [debug] [MainThread]: On debug: Close
+[0m21:18:42.729801 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F54DBC4920>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F548CB4D40>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001F54EC2E780>]}
+[0m21:18:42.731817 [debug] [MainThread]: Flushing usage events
+[0m21:18:43.156952 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:19:02.661861 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023777BE03E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000237784214F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000023778422750>]}
+
+
+============================== 21:19:02.675676 | e4e16a12-9ae7-4228-82ab-657b7c6bde57 ==============================
+[0m21:19:02.675676 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:19:02.677687 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt docs generate', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'empty': 'None', 'printer_width': '80', 'quiet': 'False', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m21:19:06.607032 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'e4e16a12-9ae7-4228-82ab-657b7c6bde57', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002377CE2E6F0>]}
+[0m21:19:06.772823 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'e4e16a12-9ae7-4228-82ab-657b7c6bde57', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002377A4C3F20>]}
+[0m21:19:06.776847 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:19:07.753886 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m21:19:07.757916 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m21:19:07.759925 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'e4e16a12-9ae7-4228-82ab-657b7c6bde57', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002377D398980>]}
+[0m21:19:11.804349 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.nyc_taxi_dbt.int_trip_enriched' (models\intermediate\int_trip_enriched.sql) depends on a node named 'stg_taxi_zones' which was not found
+[0m21:19:11.809583 [debug] [MainThread]: Command `dbt docs generate` failed at 21:19:11.807556 after 9.47 seconds
+[0m21:19:11.811594 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002377863EF90>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002377D3C6360>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002377770C3E0>]}
+[0m21:19:11.813602 [debug] [MainThread]: Flushing usage events
+[0m21:19:12.290931 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:21:08.098018 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223770FC260>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000223795E3230>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002237B237E30>]}
+
+
+============================== 21:21:08.112111 | 687509d1-41ef-4f8d-97ba-746cef9bc946 ==============================
+[0m21:21:08.112111 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:21:08.113863 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt compile', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m21:21:11.929272 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '687509d1-41ef-4f8d-97ba-746cef9bc946', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002237E4C03B0>]}
+[0m21:21:12.130162 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '687509d1-41ef-4f8d-97ba-746cef9bc946', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002237CA35040>]}
+[0m21:21:12.134182 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:21:12.966913 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m21:21:12.970942 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m21:21:12.972699 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': '687509d1-41ef-4f8d-97ba-746cef9bc946', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002237E909F70>]}
+[0m21:21:17.420592 [error] [MainThread]: Encountered an error:
+Compilation Error
+  Model 'model.nyc_taxi_dbt.int_trip_enriched' (models\intermediate\int_trip_enriched.sql) depends on a node named 'stg_taxi_zones' which was not found
+[0m21:21:17.424623 [debug] [MainThread]: Command `dbt compile` failed at 21:21:17.424623 after 9.70 seconds
+[0m21:21:17.428656 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000022379BDF7D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002237B1ED1F0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002237E93ED50>]}
+[0m21:21:17.428656 [debug] [MainThread]: Flushing usage events
+[0m21:21:18.165389 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:23:27.529197 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001271A81F440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001271A29C440>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001271CD7F8C0>]}
+
+
+============================== 21:23:27.543036 | b3056f9b-2158-4633-9a89-f3565dfb6624 ==============================
+[0m21:23:27.543036 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:23:27.545045 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt compile', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'use_experimental_parser': 'False', 'empty': 'False', 'log_cache_events': 'False', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m21:23:31.611950 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'b3056f9b-2158-4633-9a89-f3565dfb6624', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001271A3895E0>]}
+[0m21:23:31.815467 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'b3056f9b-2158-4633-9a89-f3565dfb6624', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000127201B7E00>]}
+[0m21:23:31.819494 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:23:32.854709 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m21:23:32.856724 [info ] [MainThread]: Unable to do partial parsing because saved manifest not found. Starting full parse.
+[0m21:23:32.860489 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'b3056f9b-2158-4633-9a89-f3565dfb6624', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012721AAAE40>]}
+[0m21:23:37.611901 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'b3056f9b-2158-4633-9a89-f3565dfb6624', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000127221255E0>]}
+[0m21:23:37.834855 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\manifest.json
+[0m21:23:37.840895 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\semantic_manifest.json
+[0m21:23:37.936870 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'b3056f9b-2158-4633-9a89-f3565dfb6624', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000127221FEFF0>]}
+[0m21:23:37.937376 [info ] [MainThread]: Found 9 models, 5 data tests, 2 sources, 479 macros
+[0m21:23:37.939387 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b3056f9b-2158-4633-9a89-f3565dfb6624', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001272218FA40>]}
+[0m21:23:37.945441 [info ] [MainThread]: 
+[0m21:23:37.947453 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m21:23:37.949468 [info ] [MainThread]: 
+[0m21:23:37.951481 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:23:37.964632 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_nyc_taxi_raw'
+[0m21:23:38.212190 [debug] [ThreadPool]: Using snowflake connection "list_nyc_taxi_raw"
+[0m21:23:38.212190 [debug] [ThreadPool]: On list_nyc_taxi_raw: show objects in nyc_taxi.raw
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "nyc_taxi_dbt", "target_name": "dev", "connection_name": "list_nyc_taxi_raw"} */;
+[0m21:23:38.214208 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:23:43.030510 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 4.815 seconds
+[0m21:23:43.036704 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'b3056f9b-2158-4633-9a89-f3565dfb6624', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000127221DDD60>]}
+[0m21:23:43.049569 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:23:43.051585 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.nyc_taxi_dbt.my_first_dbt_model'
+[0m21:23:43.051585 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:23:43.074719 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.my_first_dbt_model"
+[0m21:23:43.079744 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:23:43.081756 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:23:43.083769 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.schema
+[0m21:23:43.085783 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.my_first_dbt_model, now model.nyc_taxi_dbt.schema)
+[0m21:23:43.085783 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.schema
+[0m21:23:43.093836 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.schema"
+[0m21:23:43.095850 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.schema
+[0m21:23:43.099876 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.schema
+[0m21:23:43.099876 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:23:43.101886 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.schema, now model.nyc_taxi_dbt.stg_taxi_trips)
+[0m21:23:43.103896 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:23:43.119742 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.stg_taxi_trips"
+[0m21:23:43.123775 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:23:43.125528 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:23:43.127592 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:23:43.128103 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.stg_taxi_trips, now model.nyc_taxi_dbt.stg_taxi_zones)
+[0m21:23:43.130133 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:23:43.141204 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.stg_taxi_zones"
+[0m21:23:43.142455 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:23:43.144471 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:23:43.144471 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:23:43.146484 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.stg_taxi_zones, now model.nyc_taxi_dbt.my_second_dbt_model)
+[0m21:23:43.148494 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:23:43.157821 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.my_second_dbt_model"
+[0m21:23:43.159838 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:23:43.163856 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:23:43.163856 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:23:43.165870 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.my_second_dbt_model, now test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710)
+[0m21:23:43.167879 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:23:43.207607 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710"
+[0m21:23:43.209617 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:23:43.211627 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:23:43.211627 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:23:43.213640 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710, now test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321)
+[0m21:23:43.215653 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:23:43.237287 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321"
+[0m21:23:43.241309 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:23:43.243320 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:23:43.245337 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.dim_locations
+[0m21:23:43.245337 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321, now model.nyc_taxi_dbt.dim_locations)
+[0m21:23:43.247353 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.dim_locations
+[0m21:23:43.256869 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.dim_locations"
+[0m21:23:43.260891 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.dim_locations
+[0m21:23:43.262899 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.dim_locations
+[0m21:23:43.264915 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:23:43.266924 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.dim_locations, now model.nyc_taxi_dbt.int_trip_enriched)
+[0m21:23:43.266924 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:23:43.279013 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.int_trip_enriched"
+[0m21:23:43.282780 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:23:43.284773 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:23:43.286790 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:23:43.288798 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.int_trip_enriched, now test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778)
+[0m21:23:43.290807 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:23:43.304630 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778"
+[0m21:23:43.306646 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:23:43.310675 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:23:43.310675 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:23:43.312690 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778, now test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493)
+[0m21:23:43.314444 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:23:43.322496 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493"
+[0m21:23:43.324513 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:23:43.326525 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:23:43.328539 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.fact_trips
+[0m21:23:43.330293 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493, now model.nyc_taxi_dbt.fact_trips)
+[0m21:23:43.331417 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.fact_trips
+[0m21:23:43.540791 [debug] [Thread-1 (]: Compilation Error in model fact_trips (models\marts\fact_trips.sql)
+  'dbt_utils' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps".
+[0m21:23:43.542802 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.fact_trips
+[0m21:23:43.544813 [debug] [Thread-4 (]: Marking all children of 'model.nyc_taxi_dbt.fact_trips' to be skipped because of status 'error'.  Reason: Compilation Error in model fact_trips (models\marts\fact_trips.sql)
+  'dbt_utils' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps"..
+[0m21:23:43.546828 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:23:43.548840 [debug] [MainThread]: Connection 'list_nyc_taxi_raw' was left open.
+[0m21:23:43.550617 [debug] [MainThread]: On list_nyc_taxi_raw: Close
+[0m21:23:43.683354 [debug] [MainThread]: Connection 'model.nyc_taxi_dbt.fact_trips' was properly closed.
+[0m21:23:43.685375 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Compilation Error in model fact_trips (models\marts\fact_trips.sql)
+    'dbt_utils' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps".
+[0m21:23:43.689336 [debug] [MainThread]: Command `dbt compile` failed at 21:23:43.688799 after 16.55 seconds
+[0m21:23:43.691369 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001271CF09AC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012721F512E0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012722198680>]}
+[0m21:23:43.693127 [debug] [MainThread]: Flushing usage events
+[0m21:23:44.312422 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:24:18.462110 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FF388F470>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FF4111250>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FF38DA330>]}
+
+
+============================== 21:24:18.474191 | 5e0b7637-467b-494f-9a19-ce85a900eacb ==============================
+[0m21:24:18.474191 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:24:18.476205 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt debug', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'log_cache_events': 'False', 'quiet': 'False', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'profiles_dir': 'C:\\Users\\user\\.dbt'}
+[0m21:24:18.554322 [info ] [MainThread]: dbt version: 1.10.13
+[0m21:24:18.556336 [info ] [MainThread]: python version: 3.12.7
+[0m21:24:18.558357 [info ] [MainThread]: python path: C:\Anaconda3\python.exe
+[0m21:24:18.560374 [info ] [MainThread]: os info: Windows-11-10.0.26200-SP0
+[0m21:24:21.772653 [info ] [MainThread]: Using profiles dir at C:\Users\user\.dbt
+[0m21:24:21.774665 [info ] [MainThread]: Using profiles.yml file at C:\Users\user\.dbt\profiles.yml
+[0m21:24:21.776677 [info ] [MainThread]: Using dbt_project.yml file at C:\Users\user\snowfl\nyc_taxi_dbt\dbt_project.yml
+[0m21:24:21.782744 [info ] [MainThread]: adapter type: snowflake
+[0m21:24:21.784760 [info ] [MainThread]: adapter version: 1.10.2
+[0m21:24:22.146799 [info ] [MainThread]: Configuration:
+[0m21:24:22.148815 [info ] [MainThread]:   profiles.yml file [[32mOK found and valid[0m]
+[0m21:24:22.152586 [info ] [MainThread]:   dbt_project.yml file [[32mOK found and valid[0m]
+[0m21:24:22.154083 [info ] [MainThread]: Required dependencies:
+[0m21:24:22.156103 [debug] [MainThread]: Executing "git --help"
+[0m21:24:22.270242 [debug] [MainThread]: STDOUT: "b"usage: git [-v | --version] [-h | --help] [-C <path>] [-c <name>=<value>]\n           [--exec-path[=<path>]] [--html-path] [--man-path] [--info-path]\n           [-p | --paginate | -P | --no-pager] [--no-replace-objects] [--no-lazy-fetch]\n           [--no-optional-locks] [--no-advice] [--bare] [--git-dir=<path>]\n           [--work-tree=<path>] [--namespace=<name>] [--config-env=<name>=<envvar>]\n           <command> [<args>]\n\nThese are common Git commands used in various situations:\n\nstart a working area (see also: git help tutorial)\n   clone      Clone a repository into a new directory\n   init       Create an empty Git repository or reinitialize an existing one\n\nwork on the current change (see also: git help everyday)\n   add        Add file contents to the index\n   mv         Move or rename a file, a directory, or a symlink\n   restore    Restore working tree files\n   rm         Remove files from the working tree and from the index\n\nexamine the history and state (see also: git help revisions)\n   bisect     Use binary search to find the commit that introduced a bug\n   diff       Show changes between commits, commit and working tree, etc\n   grep       Print lines matching a pattern\n   log        Show commit logs\n   show       Show various types of objects\n   status     Show the working tree status\n\ngrow, mark and tweak your common history\n   backfill   Download missing objects in a partial clone\n   branch     List, create, or delete branches\n   commit     Record changes to the repository\n   merge      Join two or more development histories together\n   rebase     Reapply commits on top of another base tip\n   reset      Reset current HEAD to the specified state\n   switch     Switch branches\n   tag        Create, list, delete or verify a tag object signed with GPG\n\ncollaborate (see also: git help workflows)\n   fetch      Download objects and refs from another repository\n   pull       Fetch from and integrate with another repository or a local branch\n   push       Update remote refs along with associated objects\n\n'git help -a' and 'git help -g' list available subcommands and some\nconcept guides. See 'git help <command>' or 'git help <concept>'\nto read about a specific subcommand or concept.\nSee 'git help git' for an overview of the system.\n""
+[0m21:24:22.270242 [debug] [MainThread]: STDERR: "b''"
+[0m21:24:22.272256 [info ] [MainThread]:  - git [[32mOK found[0m]
+
+[0m21:24:22.274269 [info ] [MainThread]: Connection:
+[0m21:24:22.274269 [info ] [MainThread]:   account: czbgsfa-qh66563
+[0m21:24:22.280342 [info ] [MainThread]:   user: araba101
+[0m21:24:22.280342 [info ] [MainThread]:   database: nyc_taxi
+[0m21:24:22.281848 [info ] [MainThread]:   warehouse: taxi_wh
+[0m21:24:22.281848 [info ] [MainThread]:   role: public
+[0m21:24:22.283866 [info ] [MainThread]:   schema: raw
+[0m21:24:22.285880 [info ] [MainThread]:   authenticator: None
+[0m21:24:22.287892 [info ] [MainThread]:   oauth_client_id: None
+[0m21:24:22.287892 [info ] [MainThread]:   query_tag: None
+[0m21:24:22.289907 [info ] [MainThread]:   client_session_keep_alive: False
+[0m21:24:22.291946 [info ] [MainThread]:   host: None
+[0m21:24:22.295476 [info ] [MainThread]:   port: None
+[0m21:24:22.295476 [info ] [MainThread]:   proxy_host: None
+[0m21:24:22.297489 [info ] [MainThread]:   proxy_port: None
+[0m21:24:22.297489 [info ] [MainThread]:   protocol: None
+[0m21:24:22.299503 [info ] [MainThread]:   connect_retries: 1
+[0m21:24:22.301540 [info ] [MainThread]:   connect_timeout: None
+[0m21:24:22.301540 [info ] [MainThread]:   retry_on_database_errors: False
+[0m21:24:22.303557 [info ] [MainThread]:   retry_all: False
+[0m21:24:22.305568 [info ] [MainThread]:   insecure_mode: False
+[0m21:24:22.305568 [info ] [MainThread]:   reuse_connections: True
+[0m21:24:22.308883 [info ] [MainThread]:   s3_stage_vpce_dns_name: None
+[0m21:24:22.310892 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:24:23.163028 [debug] [MainThread]: Acquiring new snowflake connection 'debug'
+[0m21:24:23.319120 [debug] [MainThread]: Using snowflake connection "debug"
+[0m21:24:23.321128 [debug] [MainThread]: On debug: select 1 as id
+[0m21:24:23.323140 [debug] [MainThread]: Opening a new connection, currently in state init
+[0m21:24:28.970016 [debug] [MainThread]: SQL status: SUCCESS 1 in 5.648 seconds
+[0m21:24:28.974045 [info ] [MainThread]:   Connection test: [[32mOK connection ok[0m]
+
+[0m21:24:28.976058 [info ] [MainThread]: [32mAll checks passed![0m
+[0m21:24:28.980888 [debug] [MainThread]: Command `dbt debug` succeeded at 21:24:28.980888 after 10.83 seconds
+[0m21:24:28.982906 [debug] [MainThread]: Connection 'debug' was left open.
+[0m21:24:28.982906 [debug] [MainThread]: On debug: Close
+[0m21:24:29.141802 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FF3D62AE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FF8919460>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000021FF891B230>]}
+[0m21:24:29.143816 [debug] [MainThread]: Flushing usage events
+[0m21:24:29.724041 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:25:02.405937 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F4A5EA80>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F1C0B740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F511E930>]}
+
+
+============================== 21:25:02.421778 | 37117760-8e9b-40ed-ab83-2b6434cd9dc3 ==============================
+[0m21:25:02.421778 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:25:02.423792 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt compile', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'empty': 'False', 'log_cache_events': 'False', 'use_experimental_parser': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m21:25:06.355292 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '37117760-8e9b-40ed-ab83-2b6434cd9dc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F9D5F170>]}
+[0m21:25:06.549744 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': '37117760-8e9b-40ed-ab83-2b6434cd9dc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F49AA030>]}
+[0m21:25:06.553764 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:25:07.557879 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m21:25:08.141591 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m21:25:08.143604 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m21:25:08.315972 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': '37117760-8e9b-40ed-ab83-2b6434cd9dc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F9E31DF0>]}
+[0m21:25:08.567908 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\manifest.json
+[0m21:25:08.571930 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\semantic_manifest.json
+[0m21:25:08.661723 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': '37117760-8e9b-40ed-ab83-2b6434cd9dc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F67DDA00>]}
+[0m21:25:08.661723 [info ] [MainThread]: Found 9 models, 5 data tests, 2 sources, 479 macros
+[0m21:25:08.663732 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '37117760-8e9b-40ed-ab83-2b6434cd9dc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220FA0212B0>]}
+[0m21:25:08.673832 [info ] [MainThread]: 
+[0m21:25:08.675843 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m21:25:08.675843 [info ] [MainThread]: 
+[0m21:25:08.679633 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:25:08.693466 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_nyc_taxi_raw'
+[0m21:25:09.059721 [debug] [ThreadPool]: Using snowflake connection "list_nyc_taxi_raw"
+[0m21:25:09.061732 [debug] [ThreadPool]: On list_nyc_taxi_raw: show objects in nyc_taxi.raw
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "nyc_taxi_dbt", "target_name": "dev", "connection_name": "list_nyc_taxi_raw"} */;
+[0m21:25:09.061732 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:25:13.124813 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 4.063 seconds
+[0m21:25:13.133899 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': '37117760-8e9b-40ed-ab83-2b6434cd9dc3', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220FA1EAA50>]}
+[0m21:25:13.143852 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:25:13.145865 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.nyc_taxi_dbt.my_first_dbt_model'
+[0m21:25:13.145865 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:25:13.163699 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.my_first_dbt_model"
+[0m21:25:13.165710 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:25:13.168806 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:25:13.168806 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.schema
+[0m21:25:13.170818 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.my_first_dbt_model, now model.nyc_taxi_dbt.schema)
+[0m21:25:13.172830 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.schema
+[0m21:25:13.180242 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.schema"
+[0m21:25:13.182254 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.schema
+[0m21:25:13.184263 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.schema
+[0m21:25:13.184263 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:25:13.186273 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.schema, now model.nyc_taxi_dbt.stg_taxi_trips)
+[0m21:25:13.186273 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:25:13.197625 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.stg_taxi_trips"
+[0m21:25:13.199643 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:25:13.202216 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:25:13.204227 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:25:13.204227 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.stg_taxi_trips, now model.nyc_taxi_dbt.stg_taxi_zones)
+[0m21:25:13.207250 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:25:13.215799 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.stg_taxi_zones"
+[0m21:25:13.219818 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:25:13.221831 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:25:13.223842 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:25:13.225595 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.stg_taxi_zones, now model.nyc_taxi_dbt.my_second_dbt_model)
+[0m21:25:13.227607 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:25:13.235646 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.my_second_dbt_model"
+[0m21:25:13.239663 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:25:13.241415 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:25:13.243424 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:25:13.245439 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.my_second_dbt_model, now test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710)
+[0m21:25:13.247453 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:25:13.275089 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710"
+[0m21:25:13.277100 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:25:13.279126 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:25:13.281138 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:25:13.283148 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710, now test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321)
+[0m21:25:13.283148 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:25:13.310808 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321"
+[0m21:25:13.314831 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:25:13.316841 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:25:13.318854 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.dim_locations
+[0m21:25:13.320606 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321, now model.nyc_taxi_dbt.dim_locations)
+[0m21:25:13.320606 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.dim_locations
+[0m21:25:13.332686 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.dim_locations"
+[0m21:25:13.334710 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.dim_locations
+[0m21:25:13.338479 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.dim_locations
+[0m21:25:13.338479 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:25:13.340497 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.dim_locations, now model.nyc_taxi_dbt.int_trip_enriched)
+[0m21:25:13.342509 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:25:13.354070 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.int_trip_enriched"
+[0m21:25:13.358098 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:25:13.360108 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:25:13.362118 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:25:13.362118 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.int_trip_enriched, now test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778)
+[0m21:25:13.364130 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:25:13.378217 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778"
+[0m21:25:13.382244 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:25:13.384002 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:25:13.384002 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:25:13.386023 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778, now test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493)
+[0m21:25:13.388038 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:25:13.401717 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493"
+[0m21:25:13.405740 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:25:13.407750 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:25:13.409761 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.fact_trips
+[0m21:25:13.411772 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493, now model.nyc_taxi_dbt.fact_trips)
+[0m21:25:13.411772 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.fact_trips
+[0m21:25:13.435029 [debug] [Thread-1 (]: Compilation Error in model fact_trips (models\marts\fact_trips.sql)
+  'dbt_utils' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps".
+[0m21:25:13.437039 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.fact_trips
+[0m21:25:13.439045 [debug] [Thread-4 (]: Marking all children of 'model.nyc_taxi_dbt.fact_trips' to be skipped because of status 'error'.  Reason: Compilation Error in model fact_trips (models\marts\fact_trips.sql)
+  'dbt_utils' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps"..
+[0m21:25:13.443084 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:25:13.445098 [debug] [MainThread]: Connection 'list_nyc_taxi_raw' was left open.
+[0m21:25:13.445098 [debug] [MainThread]: On list_nyc_taxi_raw: Close
+[0m21:25:13.521403 [debug] [MainThread]: Connection 'model.nyc_taxi_dbt.fact_trips' was properly closed.
+[0m21:25:13.523413 [error] [MainThread]: Encountered an error:
+Runtime Error
+  Compilation Error in model fact_trips (models\marts\fact_trips.sql)
+    'dbt_utils' is undefined. This can happen when calling a macro that does not exist. Check for typos and/or install package dependencies with "dbt deps".
+[0m21:25:13.526486 [debug] [MainThread]: Command `dbt compile` failed at 21:25:13.526486 after 11.42 seconds
+[0m21:25:13.528501 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F4B21A30>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220FA1D2180>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000220F9DFD550>]}
+[0m21:25:13.530510 [debug] [MainThread]: Flushing usage events
+[0m21:25:13.964196 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:31:39.301441 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207DC10E270>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207D928B740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207DC583AA0>]}
+
+
+============================== 21:31:39.315292 | 4f3a6503-66f2-4c2a-b885-ef3859d36260 ==============================
+[0m21:31:39.315292 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:31:39.317312 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt deps', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'printer_width': '80', 'quiet': 'False', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'write_json': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'static_parser': 'True'}
+[0m21:31:39.989824 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '4f3a6503-66f2-4c2a-b885-ef3859d36260', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207DC1D3AD0>]}
+[0m21:31:40.100813 [debug] [MainThread]: Set downloads directory='C:\Users\user\AppData\Local\Temp\dbt-downloads-6pogyi3m'
+[0m21:31:40.102824 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m21:31:40.413802 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m21:31:40.415810 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m21:31:40.510683 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m21:31:40.552167 [info ] [MainThread]: Updating lock file in file path: C:\Users\user\snowfl\nyc_taxi_dbt/package-lock.yml
+[0m21:31:40.591436 [debug] [MainThread]: Set downloads directory='C:\Users\user\AppData\Local\Temp\dbt-downloads-gi7vgc3b'
+[0m21:31:40.603513 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m21:31:41.345865 [info ] [MainThread]: Installed from version 1.1.1
+[0m21:31:41.345865 [info ] [MainThread]: Updated version available: 1.3.1
+[0m21:31:41.349224 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '4f3a6503-66f2-4c2a-b885-ef3859d36260', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207DDF468D0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207DDF46C60>]}
+[0m21:31:41.353299 [info ] [MainThread]: 
+[0m21:31:41.356314 [info ] [MainThread]: Updates available for packages: ['dbt-labs/dbt_utils']                 
+Update your versions in packages.yml, then run dbt deps
+[0m21:31:41.360359 [debug] [MainThread]: Command `dbt deps` succeeded at 21:31:41.360359 after 2.46 seconds
+[0m21:31:41.362375 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207DC685F70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207DC0E6B70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000207DC0E54F0>]}
+[0m21:31:41.362375 [debug] [MainThread]: Flushing usage events
+[0m21:31:41.935418 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:32:38.262958 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012B44C3B740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012B47D89490>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012B47D89EB0>]}
+
+
+============================== 21:32:38.275833 | 354a4f5d-d6fd-4ca8-9e69-e9b3b9321ea8 ==============================
+[0m21:32:38.275833 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:32:38.279510 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt deps', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'printer_width': '80', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'write_json': 'True', 'static_parser': 'True', 'profiles_dir': 'C:\\Users\\user\\.dbt'}
+[0m21:32:38.883423 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': '354a4f5d-d6fd-4ca8-9e69-e9b3b9321ea8', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012B4870D0D0>]}
+[0m21:32:39.099770 [debug] [MainThread]: Set downloads directory='C:\Users\user\AppData\Local\Temp\dbt-downloads-nt36tmij'
+[0m21:32:39.099770 [debug] [MainThread]: Making package index registry request: GET https://hub.getdbt.com/api/v1/index.json
+[0m21:32:39.247861 [debug] [MainThread]: Response from registry index: GET https://hub.getdbt.com/api/v1/index.json 200
+[0m21:32:39.249876 [debug] [MainThread]: Making package registry request: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json
+[0m21:32:39.344925 [debug] [MainThread]: Response from registry: GET https://hub.getdbt.com/api/v1/dbt-labs/dbt_utils.json 200
+[0m21:32:39.358759 [info ] [MainThread]: Installing dbt-labs/dbt_utils
+[0m21:32:40.132943 [info ] [MainThread]: Installed from version 1.1.1
+[0m21:32:40.134959 [info ] [MainThread]: Updated version available: 1.3.1
+[0m21:32:40.136999 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'package', 'label': '354a4f5d-d6fd-4ca8-9e69-e9b3b9321ea8', 'property_': 'install', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012B49A60EC0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012B49A61490>]}
+[0m21:32:40.141040 [info ] [MainThread]: 
+[0m21:32:40.143057 [info ] [MainThread]: Updates available for packages: ['dbt-labs/dbt_utils']                 
+Update your versions in packages.yml, then run dbt deps
+[0m21:32:40.147088 [debug] [MainThread]: Command `dbt deps` succeeded at 21:32:40.147088 after 2.25 seconds
+[0m21:32:40.148843 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012B47D89EB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012B47AE43B0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000012B49AA3230>]}
+[0m21:32:40.150854 [debug] [MainThread]: Flushing usage events
+[0m21:32:40.873524 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:35:46.373626 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020643FEB740>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206477F3E60>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000020646F332F0>]}
+
+
+============================== 21:35:46.387698 | bd718d62-8809-42af-8de2-a37f26f412fb ==============================
+[0m21:35:46.387698 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:35:46.391729 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'send_anonymous_usage_stats': 'True', 'version_check': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'use_colors': 'True', 'invocation_command': 'dbt compile', 'log_format': 'default', 'warn_error': 'None', 'introspect': 'True', 'debug': 'False', 'printer_width': '80', 'fail_fast': 'False', 'no_print': 'None', 'quiet': 'False', 'log_cache_events': 'False', 'empty': 'False', 'use_experimental_parser': 'False', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'static_parser': 'True', 'write_json': 'True'}
+[0m21:35:50.338486 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'bd718d62-8809-42af-8de2-a37f26f412fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206475A0B00>]}
+[0m21:35:50.547890 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'bd718d62-8809-42af-8de2-a37f26f412fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064C178E90>]}
+[0m21:35:50.551913 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:35:51.542194 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m21:35:52.025738 [info ] [MainThread]: Unable to do partial parsing because a project dependency has been added
+[0m21:35:52.027747 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'partial_parser', 'label': 'bd718d62-8809-42af-8de2-a37f26f412fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064C50FBC0>]}
+[0m21:35:58.894922 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'bd718d62-8809-42af-8de2-a37f26f412fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064C8B9610>]}
+[0m21:35:59.215351 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\manifest.json
+[0m21:35:59.223429 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\semantic_manifest.json
+[0m21:35:59.316526 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'bd718d62-8809-42af-8de2-a37f26f412fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064CA76F60>]}
+[0m21:35:59.316526 [info ] [MainThread]: Found 9 models, 5 data tests, 2 sources, 593 macros
+[0m21:35:59.318539 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bd718d62-8809-42af-8de2-a37f26f412fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064C1CC9B0>]}
+[0m21:35:59.327991 [info ] [MainThread]: 
+[0m21:35:59.332019 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m21:35:59.334549 [info ] [MainThread]: 
+[0m21:35:59.336593 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:35:59.356515 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_nyc_taxi_raw'
+[0m21:35:59.611841 [debug] [ThreadPool]: Using snowflake connection "list_nyc_taxi_raw"
+[0m21:35:59.611841 [debug] [ThreadPool]: On list_nyc_taxi_raw: show objects in nyc_taxi.raw
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "nyc_taxi_dbt", "target_name": "dev", "connection_name": "list_nyc_taxi_raw"} */;
+[0m21:35:59.613853 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:36:04.526435 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 4.912 seconds
+[0m21:36:04.534251 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'bd718d62-8809-42af-8de2-a37f26f412fb', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064CA76690>]}
+[0m21:36:04.544318 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:36:04.546071 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.nyc_taxi_dbt.my_first_dbt_model'
+[0m21:36:04.548085 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:36:04.573511 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.my_first_dbt_model"
+[0m21:36:04.577540 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:36:04.579549 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:36:04.581564 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.schema
+[0m21:36:04.583580 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.my_first_dbt_model, now model.nyc_taxi_dbt.schema)
+[0m21:36:04.583580 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.schema
+[0m21:36:04.591637 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.schema"
+[0m21:36:04.595415 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.schema
+[0m21:36:04.597430 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.schema
+[0m21:36:04.599445 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:36:04.601472 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.schema, now model.nyc_taxi_dbt.stg_taxi_trips)
+[0m21:36:04.601472 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:36:04.613299 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.stg_taxi_trips"
+[0m21:36:04.615309 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:36:04.615309 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:36:04.617324 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:36:04.617324 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.stg_taxi_trips, now model.nyc_taxi_dbt.stg_taxi_zones)
+[0m21:36:04.619338 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:36:04.629157 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.stg_taxi_zones"
+[0m21:36:04.631169 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:36:04.631169 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:36:04.633182 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:36:04.633182 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.stg_taxi_zones, now model.nyc_taxi_dbt.my_second_dbt_model)
+[0m21:36:04.635195 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:36:04.645004 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.my_second_dbt_model"
+[0m21:36:04.649032 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:36:04.651054 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:36:04.653068 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:36:04.655085 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.my_second_dbt_model, now test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710)
+[0m21:36:04.656845 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:36:04.694634 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710"
+[0m21:36:04.696648 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:36:04.698686 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:36:04.698686 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:36:04.700701 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710, now test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321)
+[0m21:36:04.702715 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:36:04.730389 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321"
+[0m21:36:04.734420 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:36:04.736197 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:36:04.738218 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.dim_locations
+[0m21:36:04.740230 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321, now model.nyc_taxi_dbt.dim_locations)
+[0m21:36:04.740230 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.dim_locations
+[0m21:36:04.752067 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.dim_locations"
+[0m21:36:04.755857 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.dim_locations
+[0m21:36:04.757868 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.dim_locations
+[0m21:36:04.759891 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:36:04.759891 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.dim_locations, now model.nyc_taxi_dbt.int_trip_enriched)
+[0m21:36:04.761915 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:36:04.771740 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.int_trip_enriched"
+[0m21:36:04.773755 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:36:04.775774 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:36:04.775774 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:36:04.777788 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.int_trip_enriched, now test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778)
+[0m21:36:04.777788 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:36:04.793651 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778"
+[0m21:36:04.795661 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:36:04.799438 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:36:04.801461 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:36:04.803477 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778, now test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493)
+[0m21:36:04.803477 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:36:04.817323 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493"
+[0m21:36:04.821353 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:36:04.823362 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:36:04.825377 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.fact_trips
+[0m21:36:04.827391 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493, now model.nyc_taxi_dbt.fact_trips)
+[0m21:36:04.827391 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.fact_trips
+[0m21:36:04.843306 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.fact_trips"
+[0m21:36:04.847080 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.fact_trips
+[0m21:36:04.849107 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.fact_trips
+[0m21:36:04.851126 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.fact_daily_trip_summary
+[0m21:36:04.853137 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.fact_trips, now model.nyc_taxi_dbt.fact_daily_trip_summary)
+[0m21:36:04.854716 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.fact_daily_trip_summary
+[0m21:36:04.864790 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.fact_daily_trip_summary"
+[0m21:36:04.868813 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.fact_daily_trip_summary
+[0m21:36:04.870824 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.fact_daily_trip_summary
+[0m21:36:04.872843 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.assert_positive_fare_amount
+[0m21:36:04.874860 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.fact_daily_trip_summary, now test.nyc_taxi_dbt.assert_positive_fare_amount)
+[0m21:36:04.874860 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.assert_positive_fare_amount
+[0m21:36:04.884659 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.assert_positive_fare_amount"
+[0m21:36:04.888686 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.assert_positive_fare_amount
+[0m21:36:04.892724 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.assert_positive_fare_amount
+[0m21:36:04.894482 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:36:04.896490 [debug] [MainThread]: Connection 'list_nyc_taxi_raw' was left open.
+[0m21:36:04.896997 [debug] [MainThread]: On list_nyc_taxi_raw: Close
+[0m21:36:05.228993 [debug] [MainThread]: Connection 'test.nyc_taxi_dbt.assert_positive_fare_amount' was properly closed.
+[0m21:36:05.239065 [debug] [MainThread]: Command end result
+[0m21:36:05.341463 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\manifest.json
+[0m21:36:05.347505 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\semantic_manifest.json
+[0m21:36:05.373140 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\user\snowfl\nyc_taxi_dbt\target\run_results.json
+[0m21:36:05.375149 [debug] [MainThread]: Command `dbt compile` succeeded at 21:36:05.375149 after 19.52 seconds
+[0m21:36:05.377163 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064722F500>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000002064722C200>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x00000206470E4260>]}
+[0m21:36:05.377163 [debug] [MainThread]: Flushing usage events
+[0m21:36:05.900366 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:37:07.834597 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A751CBA70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A75F80380>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A77FFD520>]}
+
+
+============================== 21:37:07.850199 | c0aa97ff-1dc8-49f0-ad39-c80cc1016072 ==============================
+[0m21:37:07.850199 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:37:07.852212 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'static_parser': 'True', 'send_anonymous_usage_stats': 'True', 'warn_error': 'None', 'cache_selected_only': 'False', 'target_path': 'None', 'version_check': 'True', 'invocation_command': 'dbt docs generate', 'log_format': 'default', 'use_colors': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'empty': 'None', 'printer_width': '80', 'use_experimental_parser': 'False', 'quiet': 'False', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'indirect_selection': 'eager', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])', 'write_json': 'True'}
+[0m21:37:11.838403 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'c0aa97ff-1dc8-49f0-ad39-c80cc1016072', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A7D037440>]}
+[0m21:37:12.074108 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'c0aa97ff-1dc8-49f0-ad39-c80cc1016072', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A7D2DF650>]}
+[0m21:37:12.078137 [info ] [MainThread]: Registered adapter: snowflake=1.10.2
+[0m21:37:13.039966 [debug] [MainThread]: checksum: 9f0c81e2574b4ff463f3d16d080df83c6982fc0372c9feeacae0504ac9ea3ffe, vars: {}, profile: , target: , version: 1.10.13
+[0m21:37:13.768846 [debug] [MainThread]: Partial parsing enabled: 0 files deleted, 0 files added, 0 files changed.
+[0m21:37:13.770855 [debug] [MainThread]: Partial parsing enabled, no changes found, skipping parsing
+[0m21:37:13.899051 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'load_project', 'label': 'c0aa97ff-1dc8-49f0-ad39-c80cc1016072', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A79D60E60>]}
+[0m21:37:14.000100 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'resource_counts', 'label': 'c0aa97ff-1dc8-49f0-ad39-c80cc1016072', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A7D7CFAA0>]}
+[0m21:37:14.002112 [info ] [MainThread]: Found 9 models, 5 data tests, 2 sources, 593 macros
+[0m21:37:14.004123 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c0aa97ff-1dc8-49f0-ad39-c80cc1016072', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A7D5D24E0>]}
+[0m21:37:14.013998 [info ] [MainThread]: 
+[0m21:37:14.013998 [info ] [MainThread]: Concurrency: 1 threads (target='dev')
+[0m21:37:14.016021 [info ] [MainThread]: 
+[0m21:37:14.020041 [debug] [MainThread]: Acquiring new snowflake connection 'master'
+[0m21:37:14.036180 [debug] [ThreadPool]: Acquiring new snowflake connection 'list_nyc_taxi_raw'
+[0m21:37:14.284440 [debug] [ThreadPool]: Using snowflake connection "list_nyc_taxi_raw"
+[0m21:37:14.286451 [debug] [ThreadPool]: On list_nyc_taxi_raw: show objects in nyc_taxi.raw
+    limit 10000
+    
+
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "nyc_taxi_dbt", "target_name": "dev", "connection_name": "list_nyc_taxi_raw"} */;
+[0m21:37:14.286451 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:37:18.984227 [debug] [ThreadPool]: SQL status: SUCCESS 2 in 4.697 seconds
+[0m21:37:18.990265 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'runnable_timing', 'label': 'c0aa97ff-1dc8-49f0-ad39-c80cc1016072', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A7D228500>]}
+[0m21:37:19.001650 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:37:19.003669 [debug] [Thread-1 (]: Acquiring new snowflake connection 'model.nyc_taxi_dbt.my_first_dbt_model'
+[0m21:37:19.005684 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:37:19.026887 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.my_first_dbt_model"
+[0m21:37:19.029421 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:37:19.031430 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.my_first_dbt_model
+[0m21:37:19.033448 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.schema
+[0m21:37:19.035455 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.my_first_dbt_model, now model.nyc_taxi_dbt.schema)
+[0m21:37:19.035455 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.schema
+[0m21:37:19.049286 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.schema"
+[0m21:37:19.053322 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.schema
+[0m21:37:19.055339 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.schema
+[0m21:37:19.057093 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:37:19.059105 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.schema, now model.nyc_taxi_dbt.stg_taxi_trips)
+[0m21:37:19.059105 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:37:19.071190 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.stg_taxi_trips"
+[0m21:37:19.074833 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:37:19.076842 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.stg_taxi_trips
+[0m21:37:19.078853 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:37:19.080867 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.stg_taxi_trips, now model.nyc_taxi_dbt.stg_taxi_zones)
+[0m21:37:19.080867 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:37:19.092707 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.stg_taxi_zones"
+[0m21:37:19.094717 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:37:19.098747 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.stg_taxi_zones
+[0m21:37:19.098747 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:37:19.100760 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.stg_taxi_zones, now model.nyc_taxi_dbt.my_second_dbt_model)
+[0m21:37:19.102778 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:37:19.112589 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.my_second_dbt_model"
+[0m21:37:19.114605 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:37:19.118638 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.my_second_dbt_model
+[0m21:37:19.120396 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:37:19.122407 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.my_second_dbt_model, now test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710)
+[0m21:37:19.122407 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:37:19.160094 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710"
+[0m21:37:19.162103 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:37:19.164117 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710
+[0m21:37:19.166126 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:37:19.166126 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.not_null_my_first_dbt_model_id.5fb22c2710, now test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321)
+[0m21:37:19.167878 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:37:19.189649 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321"
+[0m21:37:19.193683 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:37:19.195697 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321
+[0m21:37:19.197717 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.dim_locations
+[0m21:37:19.197717 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.unique_my_first_dbt_model_id.16e066b321, now model.nyc_taxi_dbt.dim_locations)
+[0m21:37:19.199468 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.dim_locations
+[0m21:37:19.209534 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.dim_locations"
+[0m21:37:19.213563 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.dim_locations
+[0m21:37:19.215317 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.dim_locations
+[0m21:37:19.217332 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:37:19.219347 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.dim_locations, now model.nyc_taxi_dbt.int_trip_enriched)
+[0m21:37:19.219347 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:37:19.233186 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.int_trip_enriched"
+[0m21:37:19.235201 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:37:19.239231 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.int_trip_enriched
+[0m21:37:19.239231 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:37:19.241247 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.int_trip_enriched, now test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778)
+[0m21:37:19.243260 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:37:19.256831 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778"
+[0m21:37:19.258843 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:37:19.260858 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778
+[0m21:37:19.262874 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:37:19.264891 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.not_null_my_second_dbt_model_id.151b76d778, now test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493)
+[0m21:37:19.264891 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:37:19.284766 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493"
+[0m21:37:19.286786 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:37:19.288797 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493
+[0m21:37:19.290804 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.fact_trips
+[0m21:37:19.292815 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly test.nyc_taxi_dbt.unique_my_second_dbt_model_id.57a0f8c493, now model.nyc_taxi_dbt.fact_trips)
+[0m21:37:19.292815 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.fact_trips
+[0m21:37:19.324462 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.fact_trips"
+[0m21:37:19.327875 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.fact_trips
+[0m21:37:19.329888 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.fact_trips
+[0m21:37:19.331901 [debug] [Thread-1 (]: Began running node model.nyc_taxi_dbt.fact_daily_trip_summary
+[0m21:37:19.333917 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.fact_trips, now model.nyc_taxi_dbt.fact_daily_trip_summary)
+[0m21:37:19.335931 [debug] [Thread-1 (]: Began compiling node model.nyc_taxi_dbt.fact_daily_trip_summary
+[0m21:37:19.343678 [debug] [Thread-1 (]: Writing injected SQL for node "model.nyc_taxi_dbt.fact_daily_trip_summary"
+[0m21:37:19.347721 [debug] [Thread-1 (]: Began executing node model.nyc_taxi_dbt.fact_daily_trip_summary
+[0m21:37:19.349731 [debug] [Thread-1 (]: Finished running node model.nyc_taxi_dbt.fact_daily_trip_summary
+[0m21:37:19.351752 [debug] [Thread-1 (]: Began running node test.nyc_taxi_dbt.assert_positive_fare_amount
+[0m21:37:19.351752 [debug] [Thread-1 (]: Re-using an available connection from the pool (formerly model.nyc_taxi_dbt.fact_daily_trip_summary, now test.nyc_taxi_dbt.assert_positive_fare_amount)
+[0m21:37:19.353762 [debug] [Thread-1 (]: Began compiling node test.nyc_taxi_dbt.assert_positive_fare_amount
+[0m21:37:19.363827 [debug] [Thread-1 (]: Writing injected SQL for node "test.nyc_taxi_dbt.assert_positive_fare_amount"
+[0m21:37:19.365842 [debug] [Thread-1 (]: Began executing node test.nyc_taxi_dbt.assert_positive_fare_amount
+[0m21:37:19.369875 [debug] [Thread-1 (]: Finished running node test.nyc_taxi_dbt.assert_positive_fare_amount
+[0m21:37:19.372897 [debug] [MainThread]: Connection 'master' was properly closed.
+[0m21:37:19.373403 [debug] [MainThread]: Connection 'list_nyc_taxi_raw' was left open.
+[0m21:37:19.373403 [debug] [MainThread]: On list_nyc_taxi_raw: Close
+[0m21:37:19.506100 [debug] [MainThread]: Connection 'test.nyc_taxi_dbt.assert_positive_fare_amount' was properly closed.
+[0m21:37:19.515897 [debug] [MainThread]: Command end result
+[0m21:37:19.762092 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\manifest.json
+[0m21:37:19.768115 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\semantic_manifest.json
+[0m21:37:19.792010 [debug] [MainThread]: Wrote artifact RunExecutionResult to C:\Users\user\snowfl\nyc_taxi_dbt\target\run_results.json
+[0m21:37:20.941037 [debug] [MainThread]: Acquiring new snowflake connection 'generate_catalog'
+[0m21:37:20.943056 [info ] [MainThread]: Building catalog
+[0m21:37:20.978098 [debug] [ThreadPool]: Acquiring new snowflake connection 'nyc_taxi.information_schema'
+[0m21:37:21.025824 [debug] [ThreadPool]: Using snowflake connection "nyc_taxi.information_schema"
+[0m21:37:21.027833 [debug] [ThreadPool]: On nyc_taxi.information_schema: with tables as (
+            select
+        table_catalog as "table_database",
+        table_schema as "table_schema",
+        table_name as "table_name",
+        case
+            when is_dynamic = 'YES' and table_type = 'BASE TABLE' THEN 'DYNAMIC TABLE'
+            else table_type
+        end as "table_type",
+        comment as "table_comment",
+
+        -- note: this is the _role_ that owns the table
+        table_owner as "table_owner",
+
+        'Clustering Key' as "stats:clustering_key:label",
+        clustering_key as "stats:clustering_key:value",
+        'The key used to cluster this table' as "stats:clustering_key:description",
+        (clustering_key is not null) as "stats:clustering_key:include",
+
+        'Row Count' as "stats:row_count:label",
+        row_count as "stats:row_count:value",
+        'An approximate count of rows in this table' as "stats:row_count:description",
+        (row_count is not null) as "stats:row_count:include",
+
+        'Approximate Size' as "stats:bytes:label",
+        bytes as "stats:bytes:value",
+        'Approximate size of the table as reported by Snowflake' as "stats:bytes:description",
+        (bytes is not null) as "stats:bytes:include",
+
+        'Last Modified' as "stats:last_modified:label",
+        to_varchar(convert_timezone('UTC', last_altered), 'yyyy-mm-dd HH24:MI'||'UTC') as "stats:last_modified:value",
+        'The timestamp for last update/change' as "stats:last_modified:description",
+        (last_altered is not null and table_type='BASE TABLE') as "stats:last_modified:include"
+    from nyc_taxi.INFORMATION_SCHEMA.tables
+            where (
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'stg_taxi_trips' and upper("table_name") = upper('stg_taxi_trips')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'fact_trips' and upper("table_name") = upper('fact_trips')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'schema' and upper("table_name") = upper('schema')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'stg_taxi_zones' and upper("table_name") = upper('stg_taxi_zones')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'fact_daily_trip_summary' and upper("table_name") = upper('fact_daily_trip_summary')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'raw_taxi_trips' and upper("table_name") = upper('raw_taxi_trips')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'my_first_dbt_model' and upper("table_name") = upper('my_first_dbt_model')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'int_trip_enriched' and upper("table_name") = upper('int_trip_enriched')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'raw_taxi_zones' and upper("table_name") = upper('raw_taxi_zones')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'my_second_dbt_model' and upper("table_name") = upper('my_second_dbt_model')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'dim_locations' and upper("table_name") = upper('dim_locations')
+
+                )
+            )
+        ),
+        columns as (
+            select
+        table_catalog as "table_database",
+        table_schema as "table_schema",
+        table_name as "table_name",
+
+        column_name as "column_name",
+        ordinal_position as "column_index",
+        data_type as "column_type",
+        comment as "column_comment"
+    from nyc_taxi.INFORMATION_SCHEMA.columns
+            where (
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'stg_taxi_trips' and upper("table_name") = upper('stg_taxi_trips')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'fact_trips' and upper("table_name") = upper('fact_trips')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'schema' and upper("table_name") = upper('schema')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'stg_taxi_zones' and upper("table_name") = upper('stg_taxi_zones')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'fact_daily_trip_summary' and upper("table_name") = upper('fact_daily_trip_summary')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'raw_taxi_trips' and upper("table_name") = upper('raw_taxi_trips')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'my_first_dbt_model' and upper("table_name") = upper('my_first_dbt_model')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'int_trip_enriched' and upper("table_name") = upper('int_trip_enriched')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'raw_taxi_zones' and upper("table_name") = upper('raw_taxi_zones')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'my_second_dbt_model' and upper("table_name") = upper('my_second_dbt_model')
+
+                )
+             or 
+                (
+                    
+    "table_schema" ilike 'raw' and upper("table_schema") = upper('raw')
+
+                    and 
+    "table_name" ilike 'dim_locations' and upper("table_name") = upper('dim_locations')
+
+                )
+            )
+        )
+        select *
+    from tables
+    join columns using ("table_database", "table_schema", "table_name")
+    order by "column_index"
+/* {"app": "dbt", "dbt_version": "1.10.13", "profile_name": "nyc_taxi_dbt", "target_name": "dev", "connection_name": "nyc_taxi.information_schema"} */
+[0m21:37:21.029839 [debug] [ThreadPool]: Opening a new connection, currently in state init
+[0m21:37:28.864747 [debug] [ThreadPool]: SQL status: SUCCESS 25 in 7.835 seconds
+[0m21:37:28.941632 [debug] [MainThread]: Wrote artifact CatalogArtifact to C:\Users\user\snowfl\nyc_taxi_dbt\target\catalog.json
+[0m21:37:29.030270 [debug] [MainThread]: Wrote artifact WritableManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\manifest.json
+[0m21:37:29.036315 [debug] [MainThread]: Wrote artifact SemanticManifest to C:\Users\user\snowfl\nyc_taxi_dbt\target\semantic_manifest.json
+[0m21:37:29.038080 [info ] [MainThread]: Catalog written to C:\Users\user\snowfl\nyc_taxi_dbt\target\catalog.json
+[0m21:37:29.044813 [debug] [MainThread]: Command `dbt docs generate` succeeded at 21:37:29.042792 after 21.58 seconds
+[0m21:37:29.046824 [debug] [MainThread]: Connection 'generate_catalog' was properly closed.
+[0m21:37:29.046824 [debug] [MainThread]: Connection 'nyc_taxi.information_schema' was left open.
+[0m21:37:29.046824 [debug] [MainThread]: On nyc_taxi.information_schema: Close
+[0m21:37:29.212517 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A751CBA70>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A7D56FCE0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x0000026A7D56F7A0>]}
+[0m21:37:29.214425 [debug] [MainThread]: Flushing usage events
+[0m21:37:29.842747 [debug] [MainThread]: An error was encountered while trying to flush usage events
+[0m21:46:06.551616 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'start', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E69E030AA0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E69D462720>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E69B4DC1A0>]}
+
+
+============================== 21:46:06.565707 | fe7dd4a9-a893-4159-b589-57162ddcf264 ==============================
+[0m21:46:06.565707 [info ] [MainThread]: Running with dbt=1.10.13
+[0m21:46:06.567473 [debug] [MainThread]: running dbt with arguments {'partial_parse': 'True', 'write_json': 'True', 'send_anonymous_usage_stats': 'True', 'use_colors': 'True', 'cache_selected_only': 'False', 'target_path': 'None', 'warn_error': 'None', 'invocation_command': 'dbt docs serve', 'log_format': 'default', 'version_check': 'True', 'introspect': 'True', 'debug': 'False', 'log_cache_events': 'False', 'fail_fast': 'False', 'no_print': 'None', 'use_experimental_parser': 'False', 'quiet': 'False', 'empty': 'None', 'printer_width': '80', 'indirect_selection': 'eager', 'log_path': 'C:\\Users\\user\\snowfl\\nyc_taxi_dbt\\logs', 'profiles_dir': 'C:\\Users\\user\\.dbt', 'static_parser': 'True', 'warn_error_options': 'WarnErrorOptionsV2(error=[], warn=[], silence=[])'}
+[0m21:46:10.321400 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'project_id', 'label': 'fe7dd4a9-a893-4159-b589-57162ddcf264', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6A29A7AA0>]}
+[0m21:46:10.484065 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'adapter_info', 'label': 'fe7dd4a9-a893-4159-b589-57162ddcf264', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6A0215790>]}
+[0m21:49:24.209366 [error] [MainThread]: Encountered an error:
+
+[0m21:49:24.335205 [error] [MainThread]: Traceback (most recent call last):
+  File "C:\Anaconda3\Lib\site-packages\dbt\cli\requires.py", line 178, in wrapper
+    result, success = func(*args, **kwargs)
+                      ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Anaconda3\Lib\site-packages\dbt\cli\requires.py", line 128, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Anaconda3\Lib\site-packages\dbt\cli\requires.py", line 272, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Anaconda3\Lib\site-packages\dbt\cli\requires.py", line 303, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Anaconda3\Lib\site-packages\dbt\cli\requires.py", line 350, in wrapper
+    return func(*args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Anaconda3\Lib\site-packages\dbt\cli\main.py", line 307, in docs_serve
+    results = task.run()
+              ^^^^^^^^^^
+  File "C:\Anaconda3\Lib\site-packages\dbt\task\docs\serve.py", line 29, in run
+    httpd.serve_forever()
+  File "C:\Anaconda3\Lib\socketserver.py", line 235, in serve_forever
+    ready = selector.select(poll_interval)
+            ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Anaconda3\Lib\selectors.py", line 323, in select
+    r, w, _ = self._select(self._readers, self._writers, [], timeout)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Anaconda3\Lib\selectors.py", line 314, in _select
+    r, w, x = select.select(r, w, w, timeout)
+              ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+KeyboardInterrupt
+
+[0m21:49:24.339235 [debug] [MainThread]: Command `dbt docs serve` failed at 21:49:24.339235 after 198.18 seconds
+[0m21:49:24.341256 [debug] [MainThread]: Sending event: {'category': 'dbt', 'action': 'invocation', 'label': 'end', 'context': [<snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E69F660FB0>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E69E470320>, <snowplow_tracker.self_describing_json.SelfDescribingJson object at 0x000001E6A16963C0>]}
+[0m21:49:24.344044 [debug] [MainThread]: Flushing usage events
+[0m21:49:24.815068 [debug] [MainThread]: An error was encountered while trying to flush usage events
